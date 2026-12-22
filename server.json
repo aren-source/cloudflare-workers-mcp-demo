@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.aren-source/cloudflare-workers-mcp-demo",
+  "title": "Cloudflare Workers Remote MCP Demo",
+  "description": "Minimal remote MCP server on Cloudflare Workers (Streamable HTTP, JSON-RPC 2.0, TypeScript).",
+  "websiteUrl": "https://mcp-worker-kit.aren-farkhehpur.workers.dev",
+  "repository": {
+    "url": "https://github.com/aren-source/cloudflare-workers-mcp-demo",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp-worker-kit.aren-farkhehpur.workers.dev/demo-mcp"
+    }
+  ]
+}
